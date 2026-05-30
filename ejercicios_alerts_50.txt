@@ -1,0 +1,271 @@
+1) Pedir el nombre al usuario
+Instrucciones:
+- Usa prompt() para pedir el nombre.
+- Usa alert() para saludarlo por su nombre.
+
+2) Preguntar la edad y mostrar si es mayor de edad
+Instrucciones:
+- Pide la edad con prompt().
+- Si es >=18, muestra alert("Eres mayor de edad").
+- Si no, muestra alert("Eres menor de edad").
+
+3) Sumar dos números dados por el usuario
+Instrucciones:
+- Pide dos números con prompt().
+- Convierte a número con Number().
+- Suma y muestra el resultado con alert().
+
+4) Preguntar el color favorito
+Instrucciones:
+- Pide el color.
+- Muestra un mensaje con alert("Tu color favorito es: ...").
+
+5) Pedir un número y mostrar su doble
+Instrucciones:
+- Pide un número.
+- Multiplica por 2.
+- Usa alert() para mostrar el doble.
+
+6) Preguntar si le gusta la pizza
+Instrucciones:
+- Usa prompt("¿Te gusta la pizza? (si/no)").
+- Muestra un alert con la respuesta.
+
+7) Pedir un número y decir si es par o impar
+Instrucciones:
+- Pide un número.
+- Usa %2 para verificar.
+- Muestra resultado por alert().
+
+8) Pedir el nombre y la edad y mostrarlos juntos
+Instrucciones:
+- Pide nombre.
+- Pide edad.
+- Muestra alert("Te llamas X y tienes Y años").
+
+9) Pedir el año de nacimiento y calcular la edad
+Instrucciones:
+- Pide año de nacimiento.
+- Calcula 2025 - año.
+- Muestra alert() con la edad.
+
+10) Pedir una palabra y mostrarla en mayúsculas
+Instrucciones:
+- Pide palabra.
+- Usa toUpperCase().
+- Muestra alert().
+
+11) Pedir dos números y mostrar cuál es mayor
+Instrucciones:
+- Pide dos números.
+- Usa if para comparar.
+- Muestra alert() indicando cuál es mayor.
+
+12) Pedir una frase y mostrar cuántos caracteres tiene
+Instrucciones:
+- Pide frase.
+- Muestra frase.length en alert().
+
+13) Preguntar el país del usuario
+Instrucciones:
+- Pide país.
+- Muestra alert("Vives en: X").
+
+14) Pedir un número y mostrar su triple
+Instrucciones:
+- Pide número.
+- Multiplica por 3.
+- Muestra en alert().
+
+15) Preguntar un número y decir si es positivo o negativo
+Instrucciones:
+- Pide número.
+- Usa if >0 o <0.
+- Muestra alert().
+
+16) Preguntar una fruta favorita
+Instrucciones:
+- Pide fruta.
+- Muestra alert("Tu fruta favorita es: X").
+
+17) Pedir una palabra y mostrarla al revés
+Instrucciones:
+- Pide palabra.
+- Usa split("").reverse().join("").
+- Muestra alert().
+
+18) Pedir el nombre y mostrar las primeras 3 letras
+Instrucciones:
+- Pide nombre.
+- Usa nombre.slice(0,3).
+- Muestra alert().
+
+19) Pedir un número y mostrar su cuadrado
+Instrucciones:
+- Pide número.
+- Multiplica por sí mismo.
+- Muestra el resultado.
+
+20) Preguntar edad y mostrar si puede votar
+Instrucciones:
+- Pide edad.
+- Si edad>=18 alert("Puedes votar").
+- Si no alert("No puedes votar").
+
+21) Pedir tres números y mostrar el promedio
+Instrucciones:
+- Pide 3 números.
+- Suma y divide entre 3.
+- Muestra alert().
+
+22) Pedir una contraseña y compararla con una fija
+Instrucciones:
+- Pide password.
+- Compara con "1234".
+- Si coincide alert("Correcto").
+
+23) Pedir un número y mostrar si es múltiplo de 5
+Instrucciones:
+- Pide número.
+- Usa num%5==0.
+- Muestra alert().
+
+24) Pedir el nombre y apellido y unirlos
+Instrucciones:
+- Pide nombre y apellido.
+- Muestra alert(nombre + " " + apellido).
+
+25) Pedir un número y mostrar si es mayor a 100
+Instrucciones:
+- Pide número.
+- Usa if.
+- Muestra alert().
+
+26) Pedir una frase y mostrar cuántas palabras tiene
+Instrucciones:
+- Pide frase.
+- Usa split(" ").
+- Muestra longitud del arreglo.
+
+27) Pedir un número y mostrar si es par, impar o cero
+Instrucciones:
+- Pide número.
+- Usa if, else if y else.
+- Muestra alert().
+
+28) Preguntar el día de la semana preferido
+Instrucciones:
+- Pide día.
+- Muestra alert("Elegiste: X").
+
+29) Preguntar la hora exacta que es
+Instrucciones:
+- Pide hora (texto libre).
+- Muestra alert("Gracias, hora registrada").
+
+30) Pedir el nombre y decir cuántas letras tiene
+Instrucciones:
+- Pide nombre.
+- Muestra nombre.length.
+
+31) Pedir número y mostrar si es mayor que 50
+Instrucciones:
+- Pide número.
+- Compara.
+- Muestra alert().
+
+32) Pedir un número y mostrarlo multiplicado por 10
+Instrucciones:
+- Multiplica por 10.
+- Muestra alert().
+
+33) Pedir un color y mostrarlo en minúsculas
+Instrucciones:
+- Usa toLowerCase().
+- Muestra alert().
+
+34) Pedir un número y decir si es divisible por 2 y 3
+Instrucciones:
+- Usa %2 y %3.
+- Muestra resultado.
+
+35) Pedir una frase y reemplazar espacios por guiones
+Instrucciones:
+- Usa replaceAll(" ","-").
+- Muestra alert().
+
+36) Preguntar el mes favorito del año
+Instrucciones:
+- Pide mes.
+- Muestra alert("Mes elegido: X").
+
+37) Pedir un número del 1 al 7 y decir qué día representa
+Instrucciones:
+- Usa if para mapear números a días.
+- Muestra alert().
+
+38) Pedir año y decir si es bisiesto
+Instrucciones:
+- Condición: año%4==0 y año%100!=0 o año%400==0.
+- Muestra alert().
+
+39) Pedir una palabra y mostrar si contiene la letra "a"
+Instrucciones:
+- Usa includes("a").
+- Muestra alert().
+
+40) Pedir un número y mostrar todos los números hasta él
+Instrucciones:
+- Usa un for.
+- Muestra con alert() el listado final como texto.
+
+41) Pedir un número y sumar todos los números desde 1 hasta él
+Instrucciones:
+- Usa un for acumulando.
+- Muestra alert().
+
+42) Pedir dos números y mostrar su resta
+Instrucciones:
+- Pide ambos números.
+- Resta.
+- Muestra alert().
+
+43) Pedir una frase y mostrarla sin vocales
+Instrucciones:
+- Reemplaza vocales con "".
+- Muestra alert().
+
+44) Pedir un número y convertirlo a string
+Instrucciones:
+- Usa num.toString().
+- Muestra alert().
+
+45) Pedir una temperatura en Celsius y convertir a Fahrenheit
+Instrucciones:
+- Fórmula: (C * 9/5) + 32.
+- Muestra alert().
+
+46) Pedir nombre de mascota
+Instrucciones:
+- Pide nombre.
+- Muestra alert("Tu mascota es: X").
+
+47) Pedir un número y mostrar si termina en 0
+Instrucciones:
+- Usa num.toString().endsWith("0").
+- Muestra alert().
+
+48) Pedir una palabra y mostrarla repetida 3 veces
+Instrucciones:
+- Usa repeat(3).
+- Muestra alert().
+
+49) Pedir un número y elevarlo al cubo
+Instrucciones:
+- Usa num ** 3.
+- Muestra alert().
+
+50) Pedir dos palabras y mostrarlas unidas con un guion
+Instrucciones:
+- Pide palabra1 y palabra2.
+- Muestra alert(p1 + "-" + p2).

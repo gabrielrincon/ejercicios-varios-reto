@@ -1,0 +1,192 @@
+1) Calcular el promedio de notas aprobadas
+Instrucciones:
+a. Crea un arreglo de notas, por ejemplo: [2.5, 3.0, 4.5, 5.0, 2.0].
+b. Usa filter para quedarte solo con las notas mayores o iguales a 3.0.
+c. Usa reduce para sumar esas notas y dividir por la cantidad de aprobadas para obtener el promedio.
+
+2) Obtener los nombres de usuarios activos ordenados alfabéticamente
+Instrucciones:
+a. Crea un arreglo de objetos: [{nombre:'Ana', activo:true}, {nombre:'Luis', activo:false}, {nombre:'Carlos', activo:true}].
+b. Usa filter para quedarte solo con los usuarios cuyo activo sea true.
+c. Usa map para obtener solo los nombres.
+d. Usa sort para ordenar los nombres alfabéticamente.
+
+3) Crear una lista de productos caros con sus nombres en mayúscula
+Instrucciones:
+a. Crea [{nombre:'Pan', precio:1000}, {nombre:'Queso', precio:5000}, {nombre:'Leche', precio:3000}].
+b. Usa filter para quedarte con productos cuyo precio sea mayor a 3000.
+c. Usa map para devolver solo el nombre en mayúsculas de esos productos.
+
+4) Obtener la suma de los cuadrados de los números pares
+Instrucciones:
+a. Crea [1,2,3,4,5,6].
+b. Usa filter para quedarte solo con los números pares.
+c. Usa map para elevar cada uno al cuadrado.
+d. Usa reduce para sumar todos los cuadrados.
+
+5) Generar un ranking de estudiantes por promedio
+Instrucciones:
+a. Crea [{nombre:'Ana', notas:[4,5]}, {nombre:'Luis', notas:[3,3]}, {nombre:'Marta', notas:[5,5]}].
+b. Usa map para convertir cada estudiante en {nombre, promedio} usando reduce sobre notas.
+c. Usa sort para ordenar de mayor a menor promedio.
+
+6) Obtener la lista de ciudades sin repetir, ordenadas
+Instrucciones:
+a. Crea ['Bogotá','Cali','Bogotá','Medellín','Cali'].
+b. Usa filter y indexOf o includes para eliminar duplicados.
+c. Usa sort para ordenar alfabéticamente la lista final.
+
+7) Calcular el total de ventas solo de productos activos
+Instrucciones:
+a. Crea [{nombre:'A', precio:1000, activo:true}, {nombre:'B', precio:2000, activo:false}, {nombre:'C', precio:3000, activo:true}].
+b. Usa filter para quedarte solo con productos activos.
+c. Usa reduce para sumar los precios de esos productos.
+
+8) Crear una lista de correos válidos en minúsculas
+Instrucciones:
+a. Crea ['USER@MAIL.COM','correo','test@mail.com']. 
+b. Usa filter para quedarte solo con los que contienen '@'.
+c. Usa map para pasarlos a minúsculas.
+d. Opcional: usa sort alfabético.
+
+9) Ordenar libros por número de páginas y devolver solo sus títulos
+Instrucciones:
+a. Crea [{titulo:'Libro A', paginas:200}, {titulo:'Libro B', paginas:150}, {titulo:'Libro C', paginas:300}].
+b. Usa sort para ordenar por la propiedad paginas de menor a mayor.
+c. Usa map para obtener solo el arreglo de títulos ordenados.
+
+10) Calcular el total de impuestos de productos con IVA
+Instrucciones:
+a. Crea [{precio:1000, iva:0.19}, {precio:2000, iva:0.1}, {precio:500, iva:0}].
+b. Usa filter para quedarte solo con los productos donde iva > 0.
+c. Usa map para calcular el impuesto de cada producto (precio * iva).
+d. Usa reduce para sumar todos los impuestos.
+
+11) Obtener las iniciales de nombres largos ordenadas
+Instrucciones:
+a. Crea ['Ana María','Luis','Carlos Andrés','Mia']. 
+b. Usa filter para quedarte con nombres cuya longitud sea mayor a 5.
+c. Usa map para obtener la primera letra de cada nombre.
+d. Usa sort para ordenar las iniciales.
+
+12) Contar cuántos números son mayores a 50 y pares
+Instrucciones:
+a. Crea [10,51,60,80,33,52].
+b. Usa filter para quedarte solo con números mayores a 50 y pares.
+c. Usa reduce para contar cuántos hay.
+
+13) Crear una lista de productos con etiqueta “CARO” o “BARATO”
+Instrucciones:
+a. Crea [1000,5000,200,8000].
+b. Usa map para convertir cada precio en un objeto {precio, etiqueta}, donde etiqueta sea 'CARO' si precio > 3000, de lo contrario 'BARATO'.
+c. Opcional: usa sort para ordenar por precio.
+
+14) Obtener el total de caracteres de palabras que contengan letra “a”
+Instrucciones:
+a. Crea ['sol','casa','luna','mar'].
+b. Usa filter para quedarte solo con palabras que tengan 'a'.
+c. Usa reduce para sumar la longitud de esas palabras.
+
+15) Devolver los nombres de usuarios mayores de edad ordenados de mayor a menor edad
+Instrucciones:
+a. Crea [{nombre:'Ana', edad:17}, {nombre:'Luis', edad:25}, {nombre:'Diana', edad:30}].
+b. Usa filter para quedarte solo con edad >= 18.
+c. Usa sort para ordenar por edad de mayor a menor.
+d. Usa map para devolver solo los nombres.
+
+16) Crear un ranking de productos por precio y devolver solo los 3 más caros
+Instrucciones:
+a. Crea [500,1200,3000,200,8000].
+b. Usa sort para ordenar de mayor a menor.
+c. Usa slice (aunque no es map/filter/reduce) para tomar los 3 primeros.
+d. Opcional: combina con map para agregar texto “Top: precio”.
+
+17) Obtener la suma de los cuadrados de números mayores que 5
+Instrucciones:
+a. Crea [2,4,6,8,10].
+b. Usa filter para quedarte con los números mayores a 5.
+c. Usa map para elevar cada número al cuadrado.
+d. Usa reduce para sumar esos cuadrados.
+
+18) Filtrar productos con stock y devolverlos ordenados por nombre
+Instrucciones:
+a. Crea [{nombre:'Teclado', stock:0}, {nombre:'Mouse', stock:10}, {nombre:'Pantalla', stock:5}].
+b. Usa filter para quedarte con stock > 0.
+c. Usa sort por nombre.
+d. Usa map para devolver solo los nombres.
+
+19) Crear una lista de tareas completadas
+Instrucciones:
+a. Crea [{texto:'Tarea 1', done:true}, {texto:'Tarea 2', done:false}, {texto:'Tarea 3', done:true}].
+b. Usa filter para quedarte solo con las tareas donde done sea true.
+c. Usa map para devolver solo el texto de esas tareas.
+
+20) Calcular el valor total de una factura
+Instrucciones:
+a. Crea [{nombre:'Prod A', precio:1000, cantidad:2}, {nombre:'Prod B', precio:2000, cantidad:1}].
+b. Usa map para calcular el subtotal de cada producto (precio * cantidad).
+c. Usa reduce para sumar todos los subtotales.
+
+21) Crear un listado de nombres únicos, ordenados, a partir de un arreglo de objetos
+Instrucciones:
+a. Crea [{nombre:'Ana'}, {nombre:'Luis'}, {nombre:'Ana'}].
+b. Usa map para obtener solo los nombres.
+c. Usa filter y indexOf para quedarte con nombres únicos.
+d. Usa sort para ordenarlos alfabéticamente.
+
+22) Crear un resumen de calificaciones
+Instrucciones:
+a. Crea [5.0,4.5,3.0,2.0,1.0].
+b. Usa filter para separar aprobadas (>=3) y reprobadas (<3).
+c. Usa reduce por separado para contar cuántas hay en cada grupo.
+d. Crea un objeto {aprobadas: X, reprobadas: Y}.
+
+23) Generar una lista de títulos de películas con duración mayor a 2 horas
+Instrucciones:
+a. Crea [{titulo:'Peli 1', duracion:90}, {titulo:'Peli 2', duracion:130}, {titulo:'Peli 3', duracion:150}].
+b. Usa filter para quedarte con duracion > 120.
+c. Usa map para devolver solo los títulos de esas películas.
+
+24) Ordenar palabras por longitud y devolver solo las 3 más cortas
+Instrucciones:
+a. Crea ['programación','sol','casa','javascript','mar'].
+b. Usa sort para ordenar por longitud de menor a mayor.
+c. Usa slice para quedarte con las 3 primeras.
+d. Opcional: usa map para devolverlas en mayúscula.
+
+25) Calcular el total de horas trabajadas en la semana
+Instrucciones:
+a. Crea [{dia:'Lunes', horas:8}, {dia:'Martes', horas:6}, {dia:'Miércoles', horas:7}].
+b. Usa reduce para sumar todas las horas.
+
+26) Crear una lista de números únicos y ordenados de menor a mayor
+Instrucciones:
+a. Crea [5,3,8,5,3,10].
+b. Usa filter + indexOf para eliminar duplicados.
+c. Usa sort para ordenarlos de menor a mayor.
+
+27) Obtener el nombre del producto más caro
+Instrucciones:
+a. Crea [{nombre:'A', precio:1000}, {nombre:'B', precio:5000}, {nombre:'C', precio:3000}].
+b. Usa reduce para encontrar el producto con precio más alto.
+c. Devuelve solo su nombre.
+
+28) Crear un listado de usuarios con etiqueta según edad
+Instrucciones:
+a. Crea [{nombre:'Ana', edad:15}, {nombre:'Luis', edad:25}, {nombre:'Carlos', edad:65}].
+b. Usa map para devolver objetos {nombre, etiqueta} donde etiqueta sea 'NIÑO' si edad <18, 'ADULTO' si edad está entre 18 y 59, y 'MAYOR' si es 60 o más.
+c. Opcional: ordena por edad usando sort.
+
+29) Calcular la cantidad total de caracteres de todos los nombres de usuarios activos
+Instrucciones:
+a. Crea [{nombre:'Ana', activo:true}, {nombre:'Luisa', activo:false}, {nombre:'Carlos', activo:true}].
+b. Usa filter para quedarte solo con los activos.
+c. Usa map para obtener los nombres.
+d. Usa reduce para sumar la longitud de todos los nombres.
+
+30) Generar una cadena con los nombres de productos baratos, separados por comas
+Instrucciones:
+a. Crea [{nombre:'Prod A', precio:100}, {nombre:'Prod B', precio:5000}, {nombre:'Prod C', precio:300}].
+b. Usa filter para quedarte con productos de precio menor a 1000.
+c. Usa map para quedarse solo con los nombres.
+d. Usa join (además de map/filter) para unirlos en una sola cadena separada por comas.

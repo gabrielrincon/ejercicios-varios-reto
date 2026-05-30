@@ -1,0 +1,179 @@
+1) Convertir una promesa simple a async/await
+Instrucciones:
+a. Crea una función que retorne una promesa resuelta con el texto "Hola async".
+b. Crea una función async llamada main() que use await para esperar esa promesa.
+c. Dentro de main(), muestra el resultado.
+d. Llama main().
+
+2) Usar async/await con setTimeout (simulación)
+Instrucciones:
+a. Crea una función que retorne una promesa que se resuelva después de 2 segundos usando setTimeout.
+b. Crea una función async que use await para esperar esa promesa.
+c. Muestra "Terminado después de 2 segundos".
+
+3) Manejar errores con try/catch
+Instrucciones:
+a. Crea una función que retorne una promesa que a veces se resuelva y a veces se rechace (por ejemplo, según un booleano fijo).
+b. Crea una función async que llame a esa promesa con await.
+c. Usa try/catch para mostrar "Éxito" o "Error capturado".
+
+4) Async/await con un valor numérico
+Instrucciones:
+a. Crea una función que retorne una promesa que entregue el número 10.
+b. Crea una función async que espere ese valor con await.
+c. Muestra el valor multiplicado por 3.
+
+5) Encadenar operaciones con async/await
+Instrucciones:
+a. Crea una función que retorne una promesa con el número 5.
+b. En una función async, usa await para obtener el número.
+c. Luego calcula el doble y el triple y muéstralos.
+
+6) Usar async/await con una "carga de datos" simulada
+Instrucciones:
+a. Crea una función que retorne una promesa que después de 1 segundo devuelva un arreglo [1,2,3].
+b. Crea una función async que espere el resultado y luego recorra el arreglo.
+c. Muestra cada valor.
+
+7) Función async que llama a otra función async
+Instrucciones:
+a. Crea una función async obtenerNumero() que retorne 10.
+b. Crea una función async calcular() que llame a obtenerNumero() con await.
+c. Dentro de calcular(), suma 5 al resultado y muéstralo.
+
+8) Uso de async/await con validación de datos
+Instrucciones:
+a. Crea una función que retorne una promesa que verifique si una edad es mayor o igual a 18.
+b. Si es válida, resuelve con "Mayor de edad"; si no, rechaza con "Menor de edad".
+c. Crea una función async que use await y try/catch para mostrar el mensaje correspondiente.
+
+9) Simular consulta de usuario
+Instrucciones:
+a. Crea una función que retorne una promesa con un objeto {nombre:'Ana', rol:'admin'} después de 1 segundo.
+b. Crea una función async mostrarUsuario() que use await para obtener el objeto.
+c. Muestra el nombre y el rol.
+
+10) Calcular promedio usando async/await
+Instrucciones:
+a. Crea una función que retorne una promesa con un arreglo de notas [3,4,5].
+b. Crea una función async que use await para obtener el arreglo.
+c. Calcula el promedio y muéstralo.
+
+11) Manejar error de división por cero
+Instrucciones:
+a. Crea una función que retorne una promesa que divida dos números.
+b. Si el divisor es 0, rechaza la promesa con un mensaje de error.
+c. Crea una función async que use await y try/catch para mostrar el resultado o el error.
+
+12) Encadenar dos awaits en una función
+Instrucciones:
+a. Crea una función que retorne una promesa con el número 3.
+b. Crea otra función que retorne una promesa con el número 4.
+c. En una función async, usa await con las dos funciones y suma los resultados.
+
+13) Simular login con async/await
+Instrucciones:
+a. Crea una función que retorne una promesa que valide usuario y contraseña (por ejemplo usuario="admin", pass="1234").
+b. Si son correctos, resuelve con "Login exitoso". Si no, rechaza con "Credenciales inválidas".
+c. Crea una función async que llame a esta promesa con await y use try/catch para mostrar el mensaje.
+
+14) Usar async/await con Promise.all
+Instrucciones:
+a. Crea tres funciones que devuelvan promesas con números 1, 2 y 3.
+b. Crea una función async que use await Promise.all([...]) para esperar las tres.
+c. Suma los números y muestra el resultado.
+
+15) Usar async/await con Promise.race
+Instrucciones:
+a. Crea dos funciones que devuelvan promesas con distintos tiempos de espera (1s y 2s).
+b. Crea una función async que use await Promise.race([...]).
+c. Muestra cuál promesa ganó.
+
+16) Transformar datos recibidos en async/await
+Instrucciones:
+a. Crea una función que retorne una promesa con un arreglo ['ana','luis','carlos'].
+b. En una función async, usa await para obtenerlo.
+c. Convierte los nombres a mayúsculas y muéstralos.
+
+17) Filtrar datos usando async/await
+Instrucciones:
+a. Crea una función que retorne una promesa con un arreglo [5,12,8,20].
+b. En una función async, usa await para obtenerlo.
+c. Filtra los números mayores que 10 y muéstralos.
+
+18) Función async que usa otra promesa interna
+Instrucciones:
+a. Crea una función que retorne una promesa que convierta un texto a mayúsculas.
+b. Crea una función async procesarTexto() que llame esa promesa con await.
+c. Muestra el texto convertido.
+
+19) Async/await con conteo
+Instrucciones:
+a. Crea una función que retorne una promesa con un arreglo de palabras.
+b. En una función async, usa await para obtenerlas.
+c. Cuenta cuántas palabras tienen más de 4 letras y muestra el número.
+
+20) Encadenar transformaciones con async/await
+Instrucciones:
+a. Crea una función que retorne una promesa con el número 10.
+b. En una función async, usa await para obtener el valor.
+c. Luego calcula el doble, luego suma 5, y muestra el resultado final.
+
+21) Simular carga de configuración
+Instrucciones:
+a. Crea una función que retorne una promesa con un objeto {tema:'oscuro', idioma:'es'} después de 1 segundo.
+b. Crea una función async que espere esta promesa.
+c. Muestra “Tema: ..., Idioma: ...”.
+
+22) Leer dos “recursos” en serie con async/await
+Instrucciones:
+a. Crea una función que retorne una promesa con el texto "Recurso 1 listo".
+b. Crea otra con "Recurso 2 listo".
+c. En una función async, usa await para esperar primero el recurso 1 y luego el recurso 2, mostrando ambos mensajes.
+
+23) Leer dos “recursos” en paralelo con Promise.all y async/await
+Instrucciones:
+a. Usa las mismas dos funciones del ejercicio anterior.
+b. Crea una función async que use await Promise.all([...]) para obtener los dos al tiempo.
+c. Muestra el resultado de ambos.
+
+24) Manejar muchos datos con async/await
+Instrucciones:
+a. Crea una función que retorne una promesa con un arreglo de números [1,2,3,4,5].
+b. Crea una función async que use await para obtenerlo.
+c. Usa map/filter/reduce dentro de esa función async para calcular la suma de los cuadrados de los números pares.
+
+25) Validar una lista de edades con async/await
+Instrucciones:
+a. Crea una función que retorne una promesa con un arreglo de edades [15,18,25,12].
+b. Crea una función async que obtenga ese arreglo con await.
+c. Separa en dos listas: mayores de edad y menores de edad y muéstralas.
+
+26) Simular una API de productos
+Instrucciones:
+a. Crea una función que retorne una promesa con [{nombre:'A',precio:1000},{nombre:'B',precio:5000}].
+b. Crea una función async que use await para obtener estos productos.
+c. Filtra los productos con precio mayor a 2000 y muestra solo sus nombres.
+
+27) Async/await con error controlado
+Instrucciones:
+a. Crea una función que retorne una promesa que siempre rechaza con un mensaje de error.
+b. Crea una función async que llame esa promesa dentro de un try/catch.
+c. Muestra el mensaje de error capturado.
+
+28) Crear una función async que devuelva un valor
+Instrucciones:
+a. Crea una función async getNumero() que retorne directamente 42 (sin promesa manual).
+b. Crea otra función async main() que use await getNumero() y muestre el valor.
+
+29) Usar async/await para un flujo condicional
+Instrucciones:
+a. Crea una función que retorne una promesa con un número.
+b. En una función async, obtén el número con await.
+c. Si el número es mayor de 10, muestra “Grande”; si no, “Pequeño”.
+
+30) Combinar async/await con un pequeño “pipeline”
+Instrucciones:
+a. Crea una función que retorne una promesa con un texto, por ejemplo "hola mundo".
+b. En una función async, obtén el texto con await.
+c. Convierte a mayúsculas, cuenta cuántos caracteres tiene y muestra ambos resultados.

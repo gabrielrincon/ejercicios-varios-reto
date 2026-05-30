@@ -1,0 +1,165 @@
+1) Crear una función que salude
+Instrucciones:
+a. Crea una función llamada saludar().
+b. Dentro, muestra “Hola”.
+c. Llama la función.
+
+2) Función que reciba un número y muestre su doble
+Instrucciones:
+a. Crea una función doble(num).
+b. Muestra num*2.
+c. Llama doble(5).
+
+3) Función que sume dos números
+Instrucciones:
+a. Crea sumar(a, b).
+b. Muestra la suma.
+c. Llama sumar(3,4).
+
+4) Función que convierte grados Celsius a Fahrenheit
+Instrucciones:
+a. Crea convertir(c).
+b. Aplica (c*9/5)+32.
+c. Llama convertir(20).
+
+5) Función que muestre si un número es par
+Instrucciones:
+a. Crea esPar(num).
+b. Si num%2==0, muestra “par”.
+c. Llama esPar(8).
+
+6) Función que muestre un nombre en mayúscula
+Instrucciones:
+a. Crea mostrar(nombre).
+b. Muestra nombre.toUpperCase().
+c. Llama la función.
+
+7) Función que calcule el área de un rectángulo
+Instrucciones:
+a. area(largo, alto).
+b. Retorna largo*alto.
+c. Muestra el resultado.
+
+8) Función que reciba un arreglo y muestre sus elementos
+Instrucciones:
+a. mostrarLista(lista).
+b. Usa forEach dentro.
+c. Llama con [1,2,3].
+
+9) Función que calcule un descuento
+Instrucciones:
+a. descuento(precio, porcentaje).
+b. Retorna precio - (precio*porcentaje/100).
+
+10) Función que devuelva el mayor entre dos números
+Instrucciones:
+a. mayor(a, b).
+b. Retorna el mayor.
+c. Llama mayor(10,5).
+
+11) Función que cuente cuántas vocales tiene un texto
+Instrucciones:
+a. contarVocales(texto).
+b. Recorre con for.
+c. Cuenta vocales y muéstralas.
+
+12) Función que muestre la tabla del 5
+Instrucciones:
+a. tabla5().
+b. Usa un for del 1 al 10.
+c. Muestra 5*i.
+
+13) Función que calcule un número elevado a otro
+Instrucciones:
+a. potencia(a,b).
+b. Retorna a**b.
+c. Llama potencia(2,3).
+
+14) Función que concatené nombre y apellido
+Instrucciones:
+a. nombreCompleto(nombre, apellido).
+b. Retorna ambos unidos.
+
+15) Función que devuelva la longitud de una palabra
+Instrucciones:
+a. longitud(palabra).
+b. Retorna palabra.length.
+
+16) Función que convierta minutos a segundos
+Instrucciones:
+a. convertir(min).
+b. Retorna min*60.
+
+17) Función que determine si una palabra contiene “a”
+Instrucciones:
+a. contieneA(palabra).
+b. Usa includes().
+c. Muestra true o false.
+
+18) Función que reciba tres números y devuelva el promedio
+Instrucciones:
+a. promedio(a,b,c).
+b. Retorna (a+b+c)/3.
+
+19) Función que muestre todos los números del 1 al 10
+Instrucciones:
+a. mostrar10().
+b. Usa un for.
+
+20) Función que convierta un precio a IVA incluido
+Instrucciones:
+a. conIva(precio).
+b. Retorna precio*1.19.
+
+21) Función que reciba un arreglo y devuelva solo los pares
+Instrucciones:
+a. pares(lista).
+b. Usa filter.
+c. Retorna resultado.
+
+22) Función que devuelva un texto invertido
+Instrucciones:
+a. invertir(texto).
+b. Usa split, reverse, join.
+
+23) Función que muestre la fecha actual
+Instrucciones:
+a. fechaHoy().
+b. Usa new Date().
+c. Muestra la fecha.
+
+24) Función que calcule el factorial
+Instrucciones:
+a. factorial(n).
+b. Usa un for multiplicando.
+c. Devuelve el resultado.
+
+25) Función que reciba una edad y muestre si es mayor de edad
+Instrucciones:
+a. mayorEdad(edad).
+b. Si edad>=18 muestra “Sí”.
+
+26) Función que reciba tres números y devuelva el mayor
+Instrucciones:
+a. mayor3(a,b,c).
+b. Retorna el mayor usando if.
+
+27) Función que reciba un arreglo y devuelva su suma
+Instrucciones:
+a. sumarLista(lista).
+b. Usa reduce.
+
+28) Función que devuelva un número aleatorio entre 1 y 10
+Instrucciones:
+a. aleatorio().
+b. Usa Math.floor(Math.random()*10)+1.
+
+29) Función que formatee un nombre como usuario
+Instrucciones:
+a. usuario(nombre).
+b. Convierte a minúsculas y reemplaza espacios con “_”.
+
+30) Función que verifique si un número está entre 1 y 100
+Instrucciones:
+a. rango(num).
+b. Si 1<=num<=100 muestra “válido”, si no “inválido”.

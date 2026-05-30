@@ -1,0 +1,191 @@
+1) Saludo usando dos funciones
+Instrucciones:
+a. Crea una función getNombre() que retorne un nombre fijo, por ejemplo "Ana".
+b. Crea una función saludar(nombre) que muestre "Hola " + nombre.
+c. Desde otra parte del código, llama getNombre() y pasa el resultado a saludar().
+
+2) Calcular el área de un rectángulo usando funciones auxiliares
+Instrucciones:
+a. Crea una función multiplicar(a, b) que retorne a*b.
+b. Crea una función areaRectangulo(base, altura) que llame a multiplicar(base, altura) y retorne el resultado.
+c. Llama areaRectangulo(5, 3) y muestra el área.
+
+3) Calcular el total a pagar con IVA y descuento
+Instrucciones:
+a. Crea una función calcularIva(precio) que retorne precio*0.19.
+b. Crea una función aplicarDescuento(precio, porcentaje) que retorne precio - (precio*porcentaje/100).
+c. Crea una función totalPagar(precioBase) que use las dos funciones anteriores: primero sume el IVA al precio y luego aplique un descuento del 10%.
+d. Muestra el resultado de totalPagar(1000).
+
+4) Convertir un nombre completo en usuario corto
+Instrucciones:
+a. Crea una función aMinusculas(texto) que retorne texto.toLowerCase().
+b. Crea una función reemplazarEspacios(texto) que reemplace los espacios por guiones bajos.
+c. Crea una función crearUsuario(nombreCompleto) que llame aMinusculas() y luego reemplazarEspacios() y retorne el usuario final.
+d. Prueba con "Juan Pérez López".
+
+5) Calcular el IMC usando funciones
+Instrucciones:
+a. Crea una función calcularImc(peso, altura) que retorne peso / (altura*altura).
+b. Crea una función clasificarImc(imc) que devuelva un texto como "Bajo", "Normal", "Sobrepeso" según el valor.
+c. Crea una función reporteImc(peso, altura) que use las dos funciones anteriores, calcule el IMC y muestre el valor y la clasificación.
+
+6) Trabajar con una lista de números
+Instrucciones:
+a. Crea una función obtenerPares(lista) que use filter para devolver solo los pares.
+b. Crea una función sumar(lista) que use reduce para sumar los valores.
+c. Crea una función sumaPares(lista) que llame a obtenerPares() y luego a sumar() y muestre el resultado.
+
+7) Formatear una fecha
+Instrucciones:
+a. Crea una función agregarCero(num) que, si num < 10, retorne "0"+num, si no, retorne num como string.
+b. Crea una función formatearFecha(dia, mes, anio) que use agregarCero() para día y mes y retorne "dd/mm/aaaa".
+c. Prueba con (5, 3, 2025).
+
+8) Procesar una lista de nombres
+Instrucciones:
+a. Crea una función limpiarEspacios(nombre) que haga trim() al texto.
+b. Crea una función aMayusculas(nombre) que retorne nombre.toUpperCase().
+c. Crea una función procesarNombres(lista) que use map y llame limpiarEspacios() y aMayusculas() para cada nombre.
+d. Prueba con ['  ana ','luis  '].
+
+9) Reporte de notas
+Instrucciones:
+a. Crea una función promedioNotas(notas) que use reduce para obtener el promedio.
+b. Crea una función aprobado(promedio) que retorne true si promedio >= 3.
+c. Crea una función reporteEstudiante(nombre, notas) que use las dos funciones anteriores y muestre “Aprobado” o “Reprobado” junto con el nombre.
+
+10) Contar vocales en un texto usando funciones
+Instrucciones:
+a. Crea una función esVocal(letra) que retorne true si la letra es a,e,i,o,u.
+b. Crea una función contarVocales(texto) que recorra el texto y llame esVocal() para contar.
+c. Crea una función mostrarConteoVocales(texto) que use contarVocales() y muestre el número de vocales.
+
+11) Sistema simple de login
+Instrucciones:
+a. Crea una función validarUsuario(usuario) que retorne true si usuario es “admin”.
+b. Crea una función validarPassword(pass) que retorne true si pass es “1234”.
+c. Crea una función login(usuario, pass) que use las 2 funciones y muestre “Acceso permitido” o “Acceso denegado”.
+
+12) Convertir una lista de precios a otra moneda
+Instrucciones:
+a. Crea una función convertirMoneda(precio, tasa) que retorne precio*tasa.
+b. Crea una función convertirLista(precios, tasa) que use map y llame a convertirMoneda para cada precio.
+c. Muestra el resultado de convertirLista([1000,2000], 0.25).
+
+13) Procesar un texto para estadísticas
+Instrucciones:
+a. Crea una función contarPalabras(texto) que separe por espacios y cuente.
+b. Crea una función contarCaracteres(texto) que retorne texto.length.
+c. Crea una función resumenTexto(texto) que llame ambas funciones y muestre “Palabras: X, Caracteres: Y”.
+
+14) Filtrar y ordenar una lista de números
+Instrucciones:
+a. Crea una función filtrarMayores(lista, limite) que use filter para dejar solo los números > limite.
+b. Crea una función ordenarAsc(lista) que use sort para ordenar ascendente.
+c. Crea una función procesarNumeros(lista, limite) que use filtrarMayores() y luego ordenarAsc() y muestre el resultado final.
+
+15) Crear alias para correos
+Instrucciones:
+a. Crea una función tomarInicial(nombre) que retorne la primera letra en minúscula.
+b. Crea una función limpiarApellido(apellido) que lo pase a minúscula y reemplace espacios con nada.
+c. Crea una función crearAlias(nombre, apellido) que use las dos anteriores y retorne “inicial+apellido” (ejemplo: jgomez).
+
+16) Validar una contraseña usando varias funciones
+Instrucciones:
+a. Crea una función tieneLongitudMinima(pass) que retorne true si pass.length >= 8.
+b. Crea una función contieneNumero(pass) que revise si alguna posición es un dígito.
+c. Crea una función passwordValida(pass) que use las dos funciones anteriores y retorne true solo si cumple ambas condiciones.
+
+17) Sistema de calificación de productos
+Instrucciones:
+a. Crea una función promedioCalificaciones(listaCalificaciones) que use reduce.
+b. Crea una función esProductoDestacado(promedio) que retorne true si promedio >= 4.5.
+c. Crea una función mostrarEstadoProducto(nombre, listaCalificaciones) que muestre si el producto es destacado o no usando las funciones anteriores.
+
+18) Convertir y filtrar temperaturas
+Instrucciones:
+a. Crea una función celsiusAFahrenheit(c) que convierta a Fahrenheit.
+b. Crea una función convertirListaCF(listaC) que use map y llame a celsiusAFahrenheit.
+c. Crea una función filtrarCalientes(listaF, limite) que use filter para dejar solo las mayores al límite.
+d. Usa las funciones para pasar [0,20,30] a Fahrenheit y filtrar las mayores a 86°F.
+
+19) Gestión de tareas
+Instrucciones:
+a. Crea una función obtenerTareasCompletadas(lista) que use filter con done == true.
+b. Crea una función nombresTareas(lista) que use map para devolver solo los textos.
+c. Crea una función resumenTareas(lista) que llame a las dos anteriores y muestre los nombres de las tareas completadas.
+
+20) Crear un pipeline de transformación de texto
+Instrucciones:
+a. Crea una función quitarEspacios(texto) que haga trim().
+b. Crea una función aMinusculas(texto).
+c. Crea una función reemplazarAporX(texto) que reemplace las 'a' por 'x'.
+d. Crea una función transformarTexto(texto) que llame a las tres funciones en orden y retorne el resultado.
+
+21) Cálculo de nómina simple
+Instrucciones:
+a. Crea una función calcularSalarioBase(horas, valorHora) que retorne horas*valorHora.
+b. Crea una función calcularBono(salarioBase) que retorne el 10% del salarioBase.
+c. Crea una función calcularSalarioTotal(horas, valorHora) que use las dos anteriores y retorne el salario total (base + bono).
+
+22) Analizar lista de números para reporte
+Instrucciones:
+a. Crea una función obtenerMinimo(lista) que use reduce.
+b. Crea una función obtenerMaximo(lista) que use reduce.
+c. Crea una función obtenerPromedio(lista) que use reduce.
+d. Crea una función reporteNumeros(lista) que muestre mínimo, máximo y promedio usando las tres funciones anteriores.
+
+23) Generar nombres de usuario desde lista de nombres completos
+Instrucciones:
+a. Crea una función crearUsuarioDesdeNombre(nombreCompleto) que:
+   - pase todo a minúsculas,
+   - reemplace espacios por “_”.
+b. Crea una función generarUsuarios(listaNombres) que use map y llame a crearUsuarioDesdeNombre para cada elemento.
+c. Prueba con ['Ana Pérez','Juan Gómez'].
+
+24) Clasificar edades en grupos
+Instrucciones:
+a. Crea una función esNino(edad) que retorne true si < 12.
+b. Crea una función esJoven(edad) que retorne true si está entre 12 y 25.
+c. Crea una función esAdulto(edad) que retorne true si > 25.
+d. Crea una función clasificarEdad(edad) que use las funciones anteriores y diga “Niño”, “Joven” o “Adulto”.
+
+25) Procesar una lista de compras
+Instrucciones:
+a. Crea una función calcularSubtotal(item) que retorne item.precio * item.cantidad.
+b. Crea una función calcularTotal(listaItems) que use map y reduce llamando a calcularSubtotal.
+c. Crea una función mostrarDetalle(listaItems) que recorra la lista, muestre cada subtotal y al final el total usando calcularTotal().
+
+26) Validar correos electrónicos simples
+Instrucciones:
+a. Crea una función tieneArroba(correo) que retorne true si incluye '@'.
+b. Crea una función terminaEnPuntoCom(correo) que retorne true si termina en '.com'.
+c. Crea una función correoValido(correo) que use ambas funciones y retorne true solo si cumple las dos condiciones.
+
+27) Simular un pequeño “router” de mensajes
+Instrucciones:
+a. Crea una función mensajeInfo() que muestre “INFO”.
+b. Crea una función mensajeError() que muestre “ERROR”.
+c. Crea una función procesarTipo(tipo) que llame a mensajeInfo si tipo es 'info' o a mensajeError si tipo es 'error'.
+
+28) Usar funciones para transformar y sumar
+Instrucciones:
+a. Crea una función alCuadrado(n) que retorne n*n.
+b. Crea una función transformarLista(lista, fn) que use map y aplique fn a cada elemento.
+c. Crea una función sumaLista(lista) que use reduce.
+d. Usa transformarLista con alCuadrado y luego sumaLista para obtener la suma de cuadrados de [1,2,3,4].
+
+29) Simular lógica de descuentos por niveles
+Instrucciones:
+a. Crea una función descuentoBronce(monto) que reste 5%.
+b. Crea una función descuentoPlata(monto) que reste 10%.
+c. Crea una función descuentoOro(monto) que reste 20%.
+d. Crea una función aplicarDescuentoNivel(nivel, monto) que llame a la función correcta según el nivel ('bronce','plata','oro').
+
+30) Cadena de validaciones numéricas
+Instrucciones:
+a. Crea una función esNumeroPositivo(n) que retorne true si n > 0.
+b. Crea una función esMenorQue100(n) que retorne true si n < 100.
+c. Crea una función esMultiploDe10(n) que retorne true si n % 10 == 0.
+d. Crea una función numeroValido(n) que use las tres funciones anteriores y retorne true solo si cumple todas las condiciones.

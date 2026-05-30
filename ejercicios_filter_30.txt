@@ -1,0 +1,149 @@
+1) Filtrar números mayores que 10
+Instrucciones:
+a. Crea [5,12,20,7].
+b. Usa filter para devolver solo los mayores que 10.
+
+2) Filtrar números pares
+Instrucciones:
+a. Crea [1,2,3,4,5,6].
+b. Usa filter para devolver solo los pares.
+
+3) Filtrar palabras con más de 4 letras
+Instrucciones:
+a. Crea ['sol','luz','estrella','mar'].
+b. Usa filter para devolver palabras con longitud > 4.
+
+4) Filtrar nombres que empiecen con “A”
+Instrucciones:
+a. Crea ['Ana','Luis','Andrés','Carlos'].
+b. Usa filter para devolver solo los que empiezan por A.
+
+5) Filtrar números negativos
+Instrucciones:
+a. Crea [10,-5,3,-2].
+b. Usa filter para devolver solo los negativos.
+
+6) Filtrar productos con precio mayor a 1000
+Instrucciones:
+a. Crea [{p:500},{p:2000},{p:1500}].
+b. Usa filter para devolver los productos caros.
+
+7) Filtrar edades mayores de edad
+Instrucciones:
+a. Crea [12,18,25,10].
+b. Usa filter para devolver solo edades >= 18.
+
+8) Filtrar palabras que contengan la letra “a”
+Instrucciones:
+a. Crea ['sol','papa','luna'].
+b. Usa filter para palabras que incluyan 'a'.
+
+9) Filtrar números impares
+Instrucciones:
+a. Crea [1,2,3,4,5].
+b. Usa filter para devolver solo impares.
+
+10) Filtrar cadenas vacías
+Instrucciones:
+a. Crea ['hola','','mundo',''].
+b. Usa filter para eliminar cadenas vacías.
+
+11) Filtrar objetos con propiedad activa
+Instrucciones:
+a. Crea [{on:true},{on:false},{on:true}].
+b. Usa filter para devolver objetos donde on sea true.
+
+12) Filtrar calificaciones aprobadas
+Instrucciones:
+a. Crea [2.5,3.0,4.5,5.0].
+b. Usa filter para devolver >= 3.0.
+
+13) Filtrar números mayores que su índice
+Instrucciones:
+a. Crea [0,2,1,4].
+b. Usa filter con (valor, i) => valor > i.
+
+14) Filtrar palabras en mayúscula
+Instrucciones:
+a. Crea ['HOLA','adios','MUNDO'].
+b. Usa filter para devolver solo mayúsculas.
+
+15) Filtrar palabras con más de 3 vocales
+Instrucciones:
+a. Crea ['aureola','sol','murcielago'].
+b. Usa filter contando vocales.
+
+16) Filtrar los números entre 10 y 20
+Instrucciones:
+a. Crea [5,12,18,30].
+b. Usa filter para números >=10 y <=20.
+
+17) Filtrar productos con stock disponible
+Instrucciones:
+a. Crea [{s:0},{s:5},{s:2}].
+b. Usa filter para devolver los que tengan s > 0.
+
+18) Filtrar números múltiplos de 3
+Instrucciones:
+a. Crea [3,5,9,10,12].
+b. Usa filter para devolver múltiplos de 3.
+
+19) Filtrar palabras que terminen en “o”
+Instrucciones:
+a. Crea ['piano','sol','carro'].
+b. Usa filter para palabras que terminen en 'o'.
+
+20) Filtrar valores booleanos verdaderos
+Instrucciones:
+a. Crea [true,false,true,false].
+b. Usa filter para devolver true.
+
+21) Filtrar números con más de dos dígitos
+Instrucciones:
+a. Crea [5,22,150,3].
+b. Usa filter devolviendo > 99.
+
+22) Filtrar objetos con edad mayor a 30
+Instrucciones:
+a. Crea [{e:20},{e:35},{e:40}].
+b. Usa filter para devolver e > 30.
+
+23) Filtrar nombres que incluyan la letra “e”
+Instrucciones:
+a. Crea ['Ana','Pedro','Luis'].
+b. Usa filter para devolver los que contienen 'e'.
+
+24) Filtrar números redondos (sin decimales)
+Instrucciones:
+a. Crea [1.5,2,3.7,4].
+b. Usa filter para devolver solo enteros.
+
+25) Filtrar palabras con longitud par
+Instrucciones:
+a. Crea ['hola','sol','casa','pie'].
+b. Usa filter con longitud % 2 === 0.
+
+26) Filtrar números mayores que 100
+Instrucciones:
+a. Crea [50,120,200,80].
+b. Usa filter para devolver > 100.
+
+27) Filtrar correos válidos (contienen @)
+Instrucciones:
+a. Crea ['a@gmail.com','correo','test@mail.com'].
+b. Usa filter revisando si contiene '@'.
+
+28) Filtrar números que terminan en 5
+Instrucciones:
+a. Crea [5,15,22,35].
+b. Usa filter devolviendo numeros % 10 === 5.
+
+29) Filtrar palabras sin la letra “a”
+Instrucciones:
+a. Crea ['sol','cama','luz'].
+b. Usa filter para excluir palabras con 'a'.
+
+30) Filtrar elementos que no sean null
+Instrucciones:
+a. Crea [1,null,2,null,3].
+b. Usa filter para eliminar los null.

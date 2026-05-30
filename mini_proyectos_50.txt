@@ -1,0 +1,349 @@
+1) Gestor de tareas básico (CRUD simple en consola)
+Instrucciones:
+a. Crea un arreglo de tareas, cada una como objeto {id, texto, completada:false}.
+b. Crea funciones para: agregarTarea, listarTareas, marcarComoCompletada(id) y eliminarTarea(id).
+c. Usa métodos como push, filter, map para actualizar la lista.
+d. Simula llamadas con console.log y varias operaciones encadenadas.
+
+2) Calculadora de gastos mensuales
+Instrucciones:
+a. Crea un arreglo de gastos, cada uno con {descripcion, valor}.
+b. Crea funciones para agregarGasto, listarGastos y calcularTotal usando reduce.
+c. Agrega una función que filtre gastos mayores a cierto valor.
+d. Muestra un resumen final con total y cantidad de gastos.
+
+3) Registro de estudiantes y promedio de notas
+Instrucciones:
+a. Crea un arreglo de estudiantes, cada uno con {nombre, notas:[...]}.
+b. Crea una función calcularPromedio(estudiante) que use reduce.
+c. Crea una función listarResultados() que muestre nombre y promedio.
+d. Filtra estudiantes aprobados (promedio >= 3) y ordénalos por promedio usando sort.
+
+4) Mini sistema de login y roles
+Instrucciones:
+a. Crea un arreglo de usuarios {usuario, password, rol}.
+b. Crea una función async login(usuario, password) que use una promesa simulando revisión de credenciales.
+c. Si es válido, resuelve el usuario; si no, lanza error.
+d. Según el rol (admin, user), muestra mensajes diferentes usando if.
+
+5) Simulador de carrito de compras
+Instrucciones:
+a. Crea un arreglo de productos disponibles con {id, nombre, precio}.
+b. Crea otro arreglo carrito vacío.
+c. Crea funciones agregarAlCarrito(idProducto), quitarDelCarrito(idProducto) y calcularTotalCarrito() usando map, filter y reduce.
+d. Muestra el detalle final del carrito y el total.
+
+6) Sistema de puntuación de un juego
+Instrucciones:
+a. Crea un arreglo de jugadores {nombre, puntosIniciales}.
+b. Crea funciones para sumarPuntos(jugador, puntos) y restarPuntos(jugador, puntos).
+c. Usa map para actualizar las puntuaciones y sort para ordenar de mayor a menor.
+d. Muestra el ranking final.
+
+7) Generador de nombres de usuario
+Instrucciones:
+a. Crea un arreglo de nombres completos.
+b. Crea una función que convierta cada nombre a usuario: minúsculas + guion bajo en lugar de espacios.
+c. Usa map para generar la lista de usuarios.
+d. Filtra nombres repetidos y deja solo usuarios únicos.
+
+8) Administrador de inventario
+Instrucciones:
+a. Crea un arreglo de productos {id, nombre, stock, precio}.
+b. Crea funciones para aumentarStock(id, cantidad) y disminuirStock(id, cantidad) sin permitir stock negativo.
+c. Crea una función listarBajoStock() que use filter para mostrar productos con stock bajo.
+d. Crea una función valorTotalInventario() que use reduce.
+
+9) Sistema de reservas de sillas
+Instrucciones:
+a. Representa 10 sillas como un arreglo de objetos {numero, reservado:false}.
+b. Crea funciones reservarSilla(numero) y liberarSilla(numero).
+c. Usa map para actualizar el estado y filter para ver cuáles están libres.
+d. Muestra un resumen de sillas ocupadas y disponibles.
+
+10) Simulador de notas y clasificación de estudiantes
+Instrucciones:
+a. Crea un arreglo de estudiantes {nombre, nota}.
+b. Crea funciones para clasificar en A, B, C según rangos de nota.
+c. Usa map para agregar una propiedad categoria a cada estudiante.
+d. Ordena por nota y muestra cuántos hay en cada categoría usando reduce.
+
+11) Generador de reportes de ventas
+Instrucciones:
+a. Crea un arreglo de ventas {producto, cantidad, precioUnitario}.
+b. Crea una función calcularSubtotal(venta) que multiplque cantidad*precioUnitario.
+c. Usa map para agregar subtotal a cada venta.
+d. Usa reduce para sumar el total de ventas y muestra el reporte.
+
+12) Filtro de correos válidos
+Instrucciones:
+a. Crea un arreglo de posibles correos.
+b. Crea una función esCorreoValido(correo) que verifique que tenga “@” y termine en “.com”.
+c. Usa filter para obtener solo correos válidos.
+d. Muestra el porcentaje de correos válidos sobre el total.
+
+13) Organizador de lista de reproducción
+Instrucciones:
+a. Crea una lista de canciones {titulo, artista, duracionEnSegundos}.
+b. Crea funciones para agregarCancion, eliminarCancion y listarCanciones.
+c. Usa reduce para calcular la duración total de la lista en minutos.
+d. Usa sort para ordenar por artista o por duración según necesites.
+
+14) Calculadora de salario con impuestos y bonificaciones
+Instrucciones:
+a. Crea un objeto empleado {nombre, salarioBase}.
+b. Crea funciones calcularImpuesto, calcularBono y calcularSalarioFinal que llamen entre sí.
+c. Usa condiciones para aplicar diferentes bonos según rangos de salario.
+d. Muestra un resumen del salario final.
+
+15) Sistema de tickets de soporte
+Instrucciones:
+a. Crea un arreglo de tickets {id, asunto, estado:'abierto'|'cerrado'}.
+b. Crea funciones abrirTicket(asunto), cerrarTicket(id), listarAbiertos() y listarCerrados().
+c. Usa filter para separar por estado y sort por id.
+d. Muestra un pequeño reporte final.
+
+16) Clasificador de productos por rango de precio
+Instrucciones:
+a. Crea un arreglo de productos {nombre, precio}.
+b. Crea funciones esBarato, esMedio, esCaro según rangos de precio.
+c. Usa filter para separar productos en tres listas.
+d. Usa reduce para contar cuántos hay en cada categoría.
+
+17) Simulador de encuesta de satisfacción
+Instrucciones:
+a. Crea un arreglo de respuestas numéricas de 1 a 5.
+b. Usa reduce para contar cuántos votos tiene cada número.
+c. Calcula el promedio general.
+d. Clasifica el resultado como “Bueno”, “Regular” o “Malo” según el promedio.
+
+18) Analizador de texto
+Instrucciones:
+a. Crea una cadena de texto larga.
+b. Crea funciones para contarPalabras, contarCaracteres, contarVocales.
+c. Usa split, filter y reduce donde sea útil.
+d. Muestra un reporte con todas las estadísticas.
+
+19) Panel de usuarios activos/inactivos
+Instrucciones:
+a. Crea usuarios {nombre, activo:true/false, rol}.
+b. Usa filter para obtener activos e inactivos.
+c. Usa map para generar etiquetas de texto como “Ana (ADMIN)”.
+d. Cuenta cuántos hay por rol usando reduce.
+
+20) Agenda de contactos
+Instrucciones:
+a. Crea un arreglo de contactos {nombre, telefono}.
+b. Crea funciones para agregarContacto, buscarContactoPorNombre, eliminarContacto.
+c. Usa find para buscar, filter para eliminar y sort para ordenar alfabéticamente.
+d. Muestra la agenda final.
+
+21) Sistema de calificaciones por materia
+Instrucciones:
+a. Crea un arreglo de materias {nombre, notas:[...] }.
+b. Crea una función que calcule el promedio por materia.
+c. Usa map para agregar promedio a cada materia.
+d. Usa sort para ordenar de la mejor a la peor materia.
+
+22) Simulador de banco de preguntas tipo test
+Instrucciones:
+a. Crea un arreglo de preguntas {texto, opciones:[...], respuestaCorrecta}.
+b. Crea funciones para mostrarPregunta y verificarRespuesta.
+c. Simula que el usuario selecciona respuestas (puedes usar variables fijas).
+d. Usa reduce para contar cuántas acertó.
+
+23) Clasificador de números
+Instrucciones:
+a. Crea un arreglo de números mezclados.
+b. Usa filter para separar positivos, negativos y ceros.
+c. Usa reduce para obtener la suma de positivos y de negativos.
+d. Muestra un resumen final.
+
+24) Simulador de cola de atención
+Instrucciones:
+a. Crea un arreglo que represente una cola de personas {nombre, turno}.
+b. Crea funciones llegarPersona, atenderPersona (quita el primero) y verColaActual.
+c. Usa shift, push y map para mostrar el estado de la cola.
+d. Simula varias atenciones.
+
+25) Sistema para gestionar una lista de deseos (wishlist)
+Instrucciones:
+a. Crea un arreglo wishlist con {nombreProducto, prioridad}.
+b. Crea funciones agregarDeseo, quitarDeseo y listarDeseos.
+c. Usa sort para ordenar por prioridad (1 alta, 3 baja).
+d. Muestra la lista ordenada.
+
+26) Resumen de gastos por categoría
+Instrucciones:
+a. Crea un arreglo de gastos {categoria, valor}.
+b. Usa reduce para agrupar y sumar por categoría (ej: comida, transporte).
+c. Convierte el resultado en un arreglo de objetos {categoria, total}.
+d. Ordena por total de mayor a menor.
+
+27) Analizador de puntuación de comentarios
+Instrucciones:
+a. Crea un arreglo de comentarios {texto, puntuacion:1-5}.
+b. Usa filter para separar comentarios buenos (>=4) y malos (<=2).
+c. Usa reduce para calcular el promedio general de puntuación.
+d. Muestra cuántos son buenos, malos y regulares.
+
+28) Planificador de estudio semanal
+Instrucciones:
+a. Crea un arreglo de días y tareas por día {dia, tareas:[...] }.
+b. Crea funciones agregarTarea(dia, tarea) y listarTareas(dia).
+c. Usa map y filter para encontrar el día correcto.
+d. Muestra un resumen de la cantidad total de tareas de la semana.
+
+29) Simulador de ranking de un torneo
+Instrucciones:
+a. Crea jugadores {nombre, victorias, derrotas}.
+b. Crea una función que calcule puntos (3 por victoria, 0 por derrota).
+c. Usa map para agregar puntos a cada jugador.
+d. Ordena usando sort y muestra el ranking.
+
+30) Historial de transacciones
+Instrucciones:
+a. Crea un arreglo de transacciones {tipo:'ingreso'|'gasto', valor}.
+b. Usa filter para separar ingresos y gastos.
+c. Usa reduce para sumar los ingresos y los gastos.
+d. Calcula el balance final y muéstralo.
+
+31) Sistema de notificaciones
+Instrucciones:
+a. Crea un arreglo de notificaciones {mensaje, leida:false}.
+b. Crea funciones marcarComoLeida(index) y obtenerNoLeidas().
+c. Usa map para actualizar y filter para listar no leídas.
+d. Muestra un resumen de cuántas faltan por leer.
+
+32) Clasificador de productos por disponibilidad
+Instrucciones:
+a. Crea productos {nombre, stock}.
+b. Usa filter para separar disponibles (stock>0) y agotados.
+c. Usa sort para ordenar disponibles por stock.
+d. Muestra ambas listas.
+
+33) Generador de estadísticas de clima
+Instrucciones:
+a. Crea un arreglo de temperaturas diarias.
+b. Crea funciones para calcular mínima, máxima y promedio usando reduce.
+c. Muestra un reporte climático.
+d. Clasifica el clima como “Frío”, “Templado” o “Caluroso” según el promedio.
+
+34) Simulador de sorteos
+Instrucciones:
+a. Crea un arreglo de participantes {nombre}.
+b. Crea una función que elija un ganador al azar.
+c. Crea otra función que quite al ganador del arreglo.
+d. Simula varios sorteos hasta que no queden participantes.
+
+35) Evaluador de rendimiento de empleados
+Instrucciones:
+a. Crea empleados {nombre, metasCumplidas, metasTotales}.
+b. Crea una función que calcule el porcentaje de cumplimiento.
+c. Usa map para agregar este porcentaje a cada empleado.
+d. Ordena por porcentaje y marca quiénes superan el 80%.
+
+36) Agrupador de palabras por longitud
+Instrucciones:
+a. Crea un arreglo de palabras.
+b. Usa reduce para crear un objeto donde las llaves sean longitudes y el valor un arreglo de palabras de esa longitud.
+c. Convierte ese objeto en arreglo para mostrarlo.
+d. Muestra el grupo con más palabras.
+
+37) Sistema simple de encuestas tipo sí/no
+Instrucciones:
+a. Crea un arreglo de respuestas 'sí' y 'no'.
+b. Usa reduce para contar cuántos sí y cuántos no.
+c. Calcula el porcentaje de cada uno.
+d. Muestra la conclusión (por ejemplo, “Gana el SÍ”).
+
+38) Analizador de rutas de viaje
+Instrucciones:
+a. Crea rutas {origen, destino, distanciaKm}.
+b. Crea función para filtrar rutas mayores a cierta distancia.
+c. Usa reduce para calcular total de kilómetros del conjunto filtrado.
+d. Muestra un resumen de viajes largos.
+
+39) Sistema de niveles de un videojuego
+Instrucciones:
+a. Crea niveles {numero, completado:true/false, tiempoSegundos}.
+b. Usa filter para obtener niveles completados.
+c. Usa reduce para calcular el tiempo total jugado.
+d. Ordena los niveles por tiempo de menor a mayor.
+
+40) Panel de control de cursos en línea
+Instrucciones:
+a. Crea cursos {titulo, inscritos, finalizados}.
+b. Calcula el porcentaje de finalización para cada curso.
+c. Ordena los cursos por este porcentaje.
+d. Muestra los tres cursos con mejor desempeño.
+
+41) Generador de etiquetas para productos
+Instrucciones:
+a. Crea productos {nombre, precio}.
+b. Usa map para generar etiquetas de texto “NOMBRE - $PRECIO”.
+c. Usa sort para ordenar etiquetas alfabéticamente.
+d. Muestra todas las etiquetas generadas.
+
+42) Agrupación de números en pares e impares
+Instrucciones:
+a. Crea un arreglo de números.
+b. Usa reduce para generar un objeto {pares:[], impares:[]}.
+c. Muestra cuántos hay en cada grupo.
+d. Calcula la suma de pares y la suma de impares por separado.
+
+43) Sistema de recordatorios diarios
+Instrucciones:
+a. Crea recordatorios {texto, hora, realizado:false}.
+b. Crea funciones marcarRealizado(hora) y listarPendientes().
+c. Usa filter y map para actualizar y mostrar.
+d. Muestra un resumen de cuántos recordatorios fueron cumplidos.
+
+44) Almacenador de logs de eventos
+Instrucciones:
+a. Crea logs {tipo:'info'|'error', mensaje}.
+b. Usa filter para separar errores de info.
+c. Cuenta cuántos errores hubo en total.
+d. Muestra un pequeño informe de cantidad de errores vs infos.
+
+45) Gestor de biblioteca personal
+Instrucciones:
+a. Crea libros {titulo, autor, leido:true/false}.
+b. Crea funciones marcarComoLeido(titulo), obtenerLeidos y obtenerNoLeidos.
+c. Usa filter y map para manejar las listas.
+d. Muestra cuántos libros leídos y no leídos tienes.
+
+46) Sistema de control de asistencia
+Instrucciones:
+a. Crea estudiantes {nombre, asistencias:[true/false,...]}.
+b. Crea una función que calcule el porcentaje de asistencia de cada estudiante.
+c. Usa map para agregar ese porcentaje.
+d. Filtra los que tienen asistencia menor al 80% y muéstralos como “en riesgo”.
+
+47) Analizador de rutas de entrega
+Instrucciones:
+a. Crea pedidos {id, entregado:true/false, tiempoEntregaMinutos}.
+b. Usa filter para obtener solo entregados.
+c. Usa reduce para calcular el tiempo promedio de entrega.
+d. Clasifica el servicio como “Rápido”, “Normal” o “Lento” según el promedio.
+
+48) Sistema de reservas de hotel (simple)
+Instrucciones:
+a. Crea habitaciones {numero, ocupada:true/false, huesped:null o nombre}.
+b. Crea funciones reservarHabitacion(numero, nombre) y liberarHabitacion(numero).
+c. Usa map para actualizar estado de las habitaciones.
+d. Muestra cuántas están libres y cuántas ocupadas.
+
+49) Gestor de proyectos y tareas
+Instrucciones:
+a. Crea proyectos {nombre, tareas:[{texto, completada}]}.
+b. Crea funciones agregarTareaAProyecto(nombreProyecto, tarea) y completarTarea(nombreProyecto, indice).
+c. Usa map y filter para actualizar proyectos.
+d. Muestra cuántas tareas totales hay completadas vs pendientes.
+
+50) Dashboard de métricas de una app
+Instrucciones:
+a. Crea métricas {nombre, valorActual, valorAnterior}.
+b. Crea una función que calcule el cambio porcentual.
+c. Usa map para agregar ese cambio a cada métrica.
+d. Usa sort para ordenar métricas desde la que más creció a la que más bajó y muestra un resumen.

@@ -1,0 +1,149 @@
+1) Sumar todos los números
+Instrucciones:
+a. Crea [1,2,3,4].
+b. Usa reduce para sumar todos los valores.
+
+2) Multiplicar todos los números
+Instrucciones:
+a. Crea [2,3,4].
+b. Usa reduce para multiplicarlos.
+
+3) Obtener el número mayor
+Instrucciones:
+a. Crea [10,25,3,8].
+b. Usa reduce para encontrar el máximo.
+
+4) Obtener el número menor
+Instrucciones:
+a. Crea [10,25,3,8].
+b. Usa reduce para encontrar el mínimo.
+
+5) Contar cuántos números son pares
+Instrucciones:
+a. Crea [1,2,3,4,5,6].
+b. Usa reduce para contar pares.
+
+6) Concatenar palabras en una frase
+Instrucciones:
+a. Crea ['Hola','mundo','JS'].
+b. Usa reduce para unirlas en una frase.
+
+7) Sumar solo los números positivos
+Instrucciones:
+a. Crea [5,-2,3,-1].
+b. Usa reduce con condición valor > 0.
+
+8) Calcular promedio de números
+Instrucciones:
+a. Crea [3,4,5,6].
+b. Usa reduce para acumular suma y divide entre longitud.
+
+9) Contar vocales en un arreglo de letras
+Instrucciones:
+a. Crea ['a','b','e','i','x'].
+b. Usa reduce para contar vocales.
+
+10) Convertir un arreglo de números a un objeto con conteo
+Instrucciones:
+a. Crea [1,1,2,3,3,3].
+b. Usa reduce para devolver objeto {1:2,2:1,3:3}.
+
+11) Sumar los dobles de los números
+Instrucciones:
+a. Crea [2,4,6].
+b. Usa reduce sumando valor*2.
+
+12) Encontrar la palabra más larga
+Instrucciones:
+a. Crea ['sol','montaña','mar'].
+b. Usa reduce para obtener la de mayor longitud.
+
+13) Contar cuántos nombres comienzan con A
+Instrucciones:
+a. Crea ['Ana','Luis','Andrés','Carlos'].
+b. Usa reduce incrementando si empieza con A.
+
+14) Sumar solo los números impares
+Instrucciones:
+a. Crea [1,2,3,4,5].
+b. Usa reduce filtrando impares.
+
+15) Convertir array de objetos a array de nombres
+Instrucciones:
+a. Crea [{n:'Ana'},{n:'Luis'}].
+b. Usa reduce para extraer los nombres.
+
+16) Obtener suma de precios
+Instrucciones:
+a. Crea [{p:10},{p:15},{p:20}].
+b. Usa reduce para sumar p.
+
+17) Agrupar números en pares e impares
+Instrucciones:
+a. Crea [1,2,3,4].
+b. Usa reduce para devolver {pares:[], impares:[]}.
+
+18) Obtener el producto solo de números mayores a 3
+Instrucciones:
+a. Crea [2,4,5].
+b. Usa reduce multiplicando solo mayores a 3.
+
+19) Contar cuántos elementos tienen más de 4 letras
+Instrucciones:
+a. Crea ['sol','arena','mar'].
+b. Usa reduce contando longitudes > 4.
+
+20) Convertir un arreglo de palabras en sus longitudes
+Instrucciones:
+a. Crea ['hola','mundo'].
+b. Usa reduce acumulando longitudes en un array.
+
+21) Sumar edades de objetos
+Instrucciones:
+a. Crea [{e:10},{e:20},{e:30}].
+b. Usa reduce para sumar e.
+
+22) Crear objeto que indique si hay valores repetidos
+Instrucciones:
+a. Crea [1,2,2,3].
+b. Usa reduce para registrar repetidos.
+
+23) Calcular el factorial de un número
+Instrucciones:
+a. Crea [1,2,3,4,5].
+b. Usa reduce multiplicando todos.
+
+24) Contar cuántos elementos son strings
+Instrucciones:
+a. Crea ['a',1,'b',2].
+b. Usa reduce contando typeof === 'string'.
+
+25) Sumar números pares y restar impares
+Instrucciones:
+a. Crea [1,2,3,4].
+b. Usa reduce sumando pares y restando impares.
+
+26) Convertir array de letras en una palabra
+Instrucciones:
+a. Crea ['H','o','l','a'].
+b. Usa reduce concatenando.
+
+27) Obtener suma de cuadrados
+Instrucciones:
+a. Crea [2,3,4].
+b. Usa reduce sumando numero**2.
+
+28) Contar cuántos valores están entre 10 y 20
+Instrucciones:
+a. Crea [5,12,18,30].
+b. Usa reduce con condición >=10 && <=20.
+
+29) Convertir array de temperaturas a Fahrenheit y sumarlas
+Instrucciones:
+a. Crea [0,10,20].
+b. Usa reduce sumando (c*9/5)+32.
+
+30) Separar números positivos y negativos
+Instrucciones:
+a. Crea [5,-3,2,-8].
+b. Usa reduce creando {positivos:[], negativos:[]}.

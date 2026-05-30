@@ -1,0 +1,149 @@
+1) Ordenar números de menor a mayor
+Instrucciones:
+a. Crea [5,2,9,1].
+b. Usa sort para ordenarlos ascendentemente.
+
+2) Ordenar números de mayor a menor
+Instrucciones:
+a. Crea [3,10,1,7].
+b. Usa sort con comparación (b-a).
+
+3) Ordenar palabras alfabéticamente
+Instrucciones:
+a. Crea ['sol','luna','estrella'].
+b. Usa sort para ordenarlas por alfabeto.
+
+4) Ordenar palabras al revés alfabéticamente
+Instrucciones:
+a. Crea ['sol','luna','estrella'].
+b. Usa sort y reverse.
+
+5) Ordenar edades de menor a mayor
+Instrucciones:
+a. Crea [15,32,7,20].
+b. Usa sort con comparación numérica.
+
+6) Ordenar nombres por longitud
+Instrucciones:
+a. Crea ['Ana','Esteban','Luis'].
+b. Usa sort comparando longitudes.
+
+7) Ordenar objetos por edad
+Instrucciones:
+a. Crea [{e:20},{e:5},{e:40}].
+b. Usa sort por e.
+
+8) Ordenar una lista de precios
+Instrucciones:
+a. Crea [500,1200,300,800].
+b. Usa sort en orden ascendente.
+
+9) Ordenar números negativos y positivos
+Instrucciones:
+a. Crea [-1,5,-10,20].
+b. Usa sort para ordenar correctamente.
+
+10) Ordenar palabras por la última letra
+Instrucciones:
+a. Crea ['sol','cielo','mar'].
+b. Usa sort comparando la última letra.
+
+11) Ordenar un arreglo de booleanos (false primero)
+Instrucciones:
+a. Crea [true,false,true,false].
+b. Usa sort para que false vaya primero.
+
+12) Ordenar una lista de ciudades alfabéticamente
+Instrucciones:
+a. Crea ['Bogotá','Cali','Medellín'].
+b. Usa sort alfabético.
+
+13) Ordenar números decimales
+Instrucciones:
+a. Crea [1.5,3.2,0.7].
+b. Usa sort numérico.
+
+14) Ordenar objetos por nombre
+Instrucciones:
+a. Crea [{n:'Luis'},{n:'Ana'}].
+b. Usa sort comparando n.
+
+15) Ordenar objetos por precio más bajo
+Instrucciones:
+a. Crea [{p:500},{p:200},{p:900}].
+b. Usa sort por p ascendente.
+
+16) Ordenar palabras ignorando mayúsculas
+Instrucciones:
+a. Crea ['Sol','luna','MAR'].
+b. Usa sort con toLowerCase().
+
+17) Ordenar números al azar y luego ordenarlos
+Instrucciones:
+a. Crea [3,1,4,2].
+b. Usa sort ascendente.
+
+18) Ordenar una lista de frases por longitud
+Instrucciones:
+a. Crea ['hola mundo','hi','javascript'].
+b. Usa sort comparando length.
+
+19) Ordenar colores alfabéticamente
+Instrucciones:
+a. Crea ['rojo','azul','verde'].
+b. Usa sort.
+
+20) Ordenar palabras por cantidad de vocales
+Instrucciones:
+a. Crea ['sol','arena','murciélago'].
+b. Usa sort contando vocales.
+
+21) Ordenar números aleatorios de forma descendente
+Instrucciones:
+a. Crea [12,4,19,7].
+b. Usa sort (b-a).
+
+22) Ordenar palabras por su primera letra
+Instrucciones:
+a. Crea ['carro','avión','barco'].
+b. Usa sort comparando la primera letra.
+
+23) Ordenar objetos por fecha (más antigua primero)
+Instrucciones:
+a. Crea [{f:2020},{f:1990},{f:2023}].
+b. Usa sort por f.
+
+24) Ordenar temperaturas en grados Celsius
+Instrucciones:
+a. Crea [25,10,30,18].
+b. Usa sort ascendente.
+
+25) Ordenar calificaciones de mayor a menor
+Instrucciones:
+a. Crea [3.5,4.8,2.9].
+b. Usa sort descendente.
+
+26) Ordenar palabras por número de consonantes
+Instrucciones:
+a. Crea ['sol','estrella','mar'].
+b. Usa sort contando consonantes.
+
+27) Ordenar números mezclados con strings (solo los números)
+Instrucciones:
+a. Crea ['hola',3,2,'adiós',10].
+b. Usa filter para números y sort.
+
+28) Ordenar un arreglo copiándolo primero
+Instrucciones:
+a. Crea [4,1,2].
+b. Usa [...arr].sort() para no modificar el original.
+
+29) Ordenar números dejando los ceros al final
+Instrucciones:
+a. Crea [0,5,2,0,7].
+b. Usa sort para mover ceros al final.
+
+30) Ordenar palabras por orden alfabético inverso directo
+Instrucciones:
+a. Crea ['manzana','pera','uva'].
+b. Usa sort y luego reverse().

@@ -1,0 +1,185 @@
+1) Llamar una función desde otra (callback básico)
+Instrucciones:
+a. Crea una función mostrarMensaje() que muestre “Hola desde callback”.
+b. Crea una función ejecutarCallback(callback) que llame a callback().
+c. Llama ejecutarCallback(mostrarMensaje).
+
+2) Callback que recibe un nombre
+Instrucciones:
+a. Crea una función saludar(nombre) que muestre “Hola ” + nombre.
+b. Crea una función procesarNombre(callback) que dentro defina un nombre fijo, por ejemplo “Ana”, y llame callback(nombre).
+c. Llama procesarNombre(saludar).
+
+3) Callback para sumar números
+Instrucciones:
+a. Crea una función mostrarResultado(resultado) que muestre “Resultado: ” + resultado.
+b. Crea una función sumar(a, b, callback) que calcule a+b y llame callback con ese valor.
+c. Llama sumar(3, 5, mostrarResultado).
+
+4) Usar setTimeout con una función callback
+Instrucciones:
+a. Crea una función decirHola() que muestre “Hola después de 2 segundos”.
+b. Usa setTimeout(decirHola, 2000) para llamarla como callback.
+
+5) Callback que decide si un número es par
+Instrucciones:
+a. Crea una función esPar(num) que muestre “Es par” o “No es par”.
+b. Crea una función procesarNumero(num, callback) que llame callback(num).
+c. Llama procesarNumero(10, esPar).
+
+6) Usar un callback para formatear texto
+Instrucciones:
+a. Crea una función aMayusculas(texto) que muestre el texto en mayúsculas.
+b. Crea una función aMinusculas(texto) que muestre el texto en minúsculas.
+c. Crea una función formatear(texto, callback) que llame callback(texto).
+d. Prueba formatear("Hola", aMayusculas) y formatear("Hola", aMinusculas).
+
+7) Callback para mostrar el doble de un número
+Instrucciones:
+a. Crea una función mostrarDoble(num) que muestre num*2.
+b. Crea una función procesar(num, callback) que llame callback(num).
+c. Llama procesar(7, mostrarDoble).
+
+8) Simular una operación asincrónica con callback
+Instrucciones:
+a. Crea una función operacionLenta(callback) que use setTimeout para, después de 1 segundo, llamar a callback().
+b. Crea una función listo() que muestre “Operación completada”.
+c. Llama operacionLenta(listo).
+
+9) Usar callback con un arreglo de números
+Instrucciones:
+a. Crea un arreglo [1,2,3,4].
+b. Crea una función recorrer(lista, callback) que use forEach y llame callback(valor) por cada elemento.
+c. Crea una función mostrarValor(v) que muestre el valor.
+d. Llama recorrer(arreglo, mostrarValor).
+
+10) Callback para filtrar manualmente
+Instrucciones:
+a. Crea una función filtrar(lista, callback) que recorra la lista y construya un nuevo arreglo con los elementos donde callback(elemento) sea true.
+b. Crea una función esMayorQue10(num) que retorne true si num > 10.
+c. Llama filtrar([5,12,20,1], esMayorQue10) y muestra el nuevo arreglo.
+
+11) Callback para transformar elementos de una lista
+Instrucciones:
+a. Crea una función transformar(lista, callback) que recorra la lista y retorne un nuevo arreglo con callback(elemento) para cada uno.
+b. Crea una función alCuadrado(num) que retorne num*num.
+c. Usa transformar([1,2,3], alCuadrado) y muestra el resultado.
+
+12) Usar callbacks con forEach directamente
+Instrucciones:
+a. Crea ['Ana','Luis','Marta'].
+b. Crea una función saludarPersona(nombre) que muestre “Hola ” + nombre.
+c. Usa forEach y pasa saludarPersona como callback.
+
+13) Callback que recibe índice y valor
+Instrucciones:
+a. Crea [10,20,30].
+b. Crea una función mostrarIndiceYValor(valor, indice) que muestre “Índice X: valor Y”.
+c. Usa forEach(lista, mostrarIndiceYValor).
+
+14) Encadenar dos callbacks simples
+Instrucciones:
+a. Crea una función paso1(callback) que muestre “Paso 1” y luego llame callback().
+b. Crea una función paso2() que muestre “Paso 2”.
+c. Llama paso1(paso2).
+
+15) Callback para decidir si un usuario puede entrar
+Instrucciones:
+a. Crea una función validarEdad(edad) que retorne true si edad >= 18.
+b. Crea una función procesarAcceso(edad, callback) que use el resultado de callback(edad) para mostrar “Puede entrar” o “No puede entrar”.
+c. Llama procesarAcceso(20, validarEdad).
+
+16) Callback para aplicar diferentes operaciones
+Instrucciones:
+a. Crea una función sumar(a,b) que retorne a+b.
+b. Crea una función multiplicar(a,b) que retorne a*b.
+c. Crea una función calcular(a,b,operacionCallback) que llame operacionCallback(a,b) y muestre el resultado.
+d. Prueba calcular(3,4,sumar) y calcular(3,4,multiplicar).
+
+17) Callback para simular una petición a servidor
+Instrucciones:
+a. Crea una función obtenerDatos(callback) que use setTimeout y, después de 1 segundo, llame callback con un texto “Datos del servidor”.
+b. Crea una función mostrarDatos(datos) que muestre el texto recibido.
+c. Llama obtenerDatos(mostrarDatos).
+
+18) Usar callback para contar solo elementos que cumplan condición
+Instrucciones:
+a. Crea una función contarSi(lista, callbackCondicion) que recorra la lista y cuente cuántos elementos hacen que callbackCondicion(elemento) sea true.
+b. Crea una función esPar(num) que retorne true si num%2==0.
+c. Usa contarSi([1,2,3,4,5,6], esPar) y muestra el conteo.
+
+19) Callback que se ejecuta después de transformar datos
+Instrucciones:
+a. Crea una función transformarLista(lista, callbackTransformar) que devuelva un nuevo arreglo usando map con callbackTransformar.
+b. Crea una función finalizar(resultado) que muestre “Proceso terminado” y el arreglo resultado.
+c. Llama transformarLista([1,2,3], x => x*2) y pasa finalizar como callback (puedes simularlo llamando finalizar(transformarLista(...))).
+
+20) Ordenar un arreglo usando una función callback de comparación
+Instrucciones:
+a. Crea [10,5,20,1].
+b. Usa sort con un callback (a,b) => a-b para ordenar de menor a mayor.
+c. Observa que sort recibe una función callback.
+
+21) Callback que se ejecuta solo si la condición es verdadera
+Instrucciones:
+a. Crea una función ejecutarSi(condicion, callback) que llame callback() solo si condicion es true.
+b. Crea una función mostrarOk() que muestre “Todo bien”.
+c. Prueba ejecutarSi(true, mostrarOk) y ejecutarSi(false, mostrarOk).
+
+22) Callback para simular validación y luego acción
+Instrucciones:
+a. Crea una función validarNumero(num, callbackOk, callbackError) que llame callbackOk() si num es positivo y callbackError() si es negativo.
+b. Crea funciones mostrarOk() y mostrarError().
+c. Prueba validarNumero(5, mostrarOk, mostrarError) y validarNumero(-3, mostrarOk, mostrarError).
+
+23) Usar callbacks con Array.map
+Instrucciones:
+a. Crea [1,2,3,4].
+b. Crea una función triple(num) que retorne num*3.
+c. Usa arr.map(triple) y guarda el resultado en otra variable. Muestra el nuevo arreglo.
+
+24) Usar callbacks con Array.filter
+Instrucciones:
+a. Crea ['casa','sol','carro','mar'].
+b. Crea una función tieneLetraA(texto) que retorne true si incluye 'a'.
+c. Usa filter(tieneLetraA) para obtener solo las palabras con 'a'.
+
+25) Callback para sumar elementos mayores a cierto valor
+Instrucciones:
+a. Crea una función esMayorQue10(num) que retorne true si num > 10.
+b. Crea una función filtrarYSumar(lista, callbackCondicion) que use filter con callbackCondicion y luego reduce para sumar.
+c. Prueba con [5,12,20,3].
+
+26) Simular una cola de pasos con callbacks
+Instrucciones:
+a. Crea tres funciones paso1, paso2, paso3 que muestren “Paso 1”, “Paso 2”, “Paso 3”.
+b. Crea una función ejecutarEnOrden(callback1, callback2, callback3) que llame callback1(), luego callback2(), luego callback3().
+c. Llama ejecutarEnOrden(paso1, paso2, paso3).
+
+27) Callback de éxito y error en una operación
+Instrucciones:
+a. Crea una función dividir(a,b, callbackOk, callbackError) que:
+   - Si b != 0 llame callbackOk(resultado).
+   - Si b == 0 llame callbackError("No se puede dividir por cero").
+b. Crea funciones mostrarResultado y mostrarError que muestren el mensaje correspondiente.
+c. Prueba dividir(10,2,mostrarResultado,mostrarError) y dividir(10,0,mostrarResultado,mostrarError).
+
+28) Callback para transformar y luego mostrar
+Instrucciones:
+a. Crea una función transformarTexto(texto, callback) que cree una nueva versión del texto y luego llame callback(nuevoTexto).
+b. Por ejemplo, que el nuevo texto sea texto en mayúsculas.
+c. Crea una función mostrarTexto(t) que lo muestre.
+d. Llama transformarTexto("hola", mostrarTexto).
+
+29) Simular carga de datos y luego filtrarlos
+Instrucciones:
+a. Crea una función cargarDatos(callback) que use setTimeout para, después de 1 segundo, llamar callback con un arreglo [10,20,30,40].
+b. Crea una función filtrarMayores25(lista) que use filter y muestre solo los > 25.
+c. Llama cargarDatos(filtrarMayores25).
+
+30) Encadenar callbacks para un flujo de trabajo
+Instrucciones:
+a. Crea una función obtenerNumero(callback) que pase un número fijo, por ejemplo 5, a callback.
+b. Crea una función multiplicarPor2(num, callback) que calcule num*2 y llame callback con el resultado.
+c. Crea una función mostrarFinal(resultado) que muestre “Resultado final: X”.
+d. Encadena las llamadas: obtenerNumero(num => multiplicarPor2(num, mostrarFinal)).

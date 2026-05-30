@@ -1,0 +1,149 @@
+1) Mostrar todos los elementos de un arreglo de frutas
+Instrucciones:
+a. Crea un arreglo ['manzana', 'pera', 'uva'].
+b. Usa forEach para mostrar cada fruta en la consola.
+
+2) Mostrar los números del 1 al 5
+Instrucciones:
+a. Crea un arreglo [1,2,3,4,5].
+b. Usa forEach para imprimir cada número.
+
+3) Mostrar los cuadrados de los números
+Instrucciones:
+a. Crea un arreglo [2,4,6,8].
+b. Usa forEach para mostrar cada número al cuadrado.
+
+4) Mostrar los nombres en mayúsculas
+Instrucciones:
+a. Crea ['ana','luis','carlos'].
+b. Usa forEach para imprimir cada nombre en mayúscula.
+
+5) Mostrar el índice de cada elemento
+Instrucciones:
+a. Crea ['rojo','verde','azul'].
+b. Usa forEach con (color, índice) y muestra “Color 0: rojo”.
+
+6) Sumar todos los elementos de un arreglo
+Instrucciones:
+a. Crea [10,20,30].
+b. Usa forEach para sumar todos y mostrar el resultado.
+
+7) Mostrar la longitud de cada palabra
+Instrucciones:
+a. Crea ['sol','estrella','luna'].
+b. Usa forEach para imprimir palabra y su longitud.
+
+8) Mostrar los precios con IVA
+Instrucciones:
+a. Crea [1000,2000,3000].
+b. Usa forEach para calcular precio*1.19 y mostrarlo.
+
+9) Mostrar si los números son pares o impares
+Instrucciones:
+a. Crea [1,2,3,4,5].
+b. Usa forEach y muestra “par” o “impar”.
+
+10) Mostrar los elementos de una lista de países
+Instrucciones:
+a. Crea ['Colombia','México','Perú'].
+b. Usa forEach para mostrar “País: Colombia”, etc.
+
+11) Concatenar los nombres en una sola cadena
+Instrucciones:
+a. Crea ['Ana','Juan','María'].
+b. Usa forEach para concatenar todos en una sola cadena y mostrarla.
+
+12) Mostrar el doble de cada número
+Instrucciones:
+a. Crea [5,10,15].
+b. Usa forEach para mostrar el doble de cada número.
+
+13) Mostrar los nombres de productos
+Instrucciones:
+a. Crea ['Pan','Leche','Huevos'].
+b. Usa forEach para mostrar “Producto: Pan”.
+
+14) Mostrar el total de letras de un arreglo de palabras
+Instrucciones:
+a. Crea ['uno','dos','tres'].
+b. Usa forEach sumando las longitudes.
+
+15) Mostrar los números mayores que 10
+Instrucciones:
+a. Crea [5,12,18,7].
+b. Usa forEach con if para mostrar solo los mayores a 10.
+
+16) Mostrar la suma de los pares
+Instrucciones:
+a. Crea [2,3,4,5,6].
+b. Usa forEach para sumar solo los pares.
+
+17) Mostrar las posiciones de las vocales en un arreglo
+Instrucciones:
+a. Crea ['a','e','i','o','u'].
+b. Usa forEach para mostrar el índice de cada vocal.
+
+18) Mostrar los números multiplicados por su índice
+Instrucciones:
+a. Crea [10,20,30].
+b. Usa forEach con (num, i) y muestra num*i.
+
+19) Mostrar todos los animales
+Instrucciones:
+a. Crea ['perro','gato','pez'].
+b. Usa forEach para mostrar “Animal: perro”.
+
+20) Mostrar los nombres en orden numerado
+Instrucciones:
+a. Crea ['Sofía','Camilo','Andrés'].
+b. Usa forEach y muestra “1. Sofía”.
+
+21) Calcular la suma acumulada
+Instrucciones:
+a. Crea [1,2,3,4].
+b. Usa forEach para ir sumando y mostrando la suma acumulada.
+
+22) Mostrar los días de la semana
+Instrucciones:
+a. Crea ['Lunes','Martes','Miércoles'].
+b. Usa forEach para mostrar cada día.
+
+23) Mostrar los elementos de un arreglo de objetos
+Instrucciones:
+a. Crea [{nombre:'Ana'},{nombre:'Luis'}].
+b. Usa forEach y muestra obj.nombre.
+
+24) Mostrar el precio total de productos
+Instrucciones:
+a. Crea [{p:10},{p:20},{p:30}].
+b. Usa forEach para sumar los valores p.
+
+25) Mostrar los elementos al revés
+Instrucciones:
+a. Crea ['a','b','c','d'].
+b. Usa forEach en el arreglo invertido (con reverse()).
+
+26) Mostrar los números del 1 al 10 multiplicados por 3
+Instrucciones:
+a. Crea [1,2,3,4,5,6,7,8,9,10].
+b. Usa forEach y muestra numero*3.
+
+27) Mostrar los números negativos de un arreglo
+Instrucciones:
+a. Crea [-1,5,-3,8,-2].
+b. Usa forEach con if para mostrar los negativos.
+
+28) Mostrar la suma total de calificaciones
+Instrucciones:
+a. Crea [3.5,4.0,4.5,5.0].
+b. Usa forEach para sumar y mostrar promedio.
+
+29) Mostrar las iniciales de nombres
+Instrucciones:
+a. Crea ['Carlos','Ana','Beatriz'].
+b. Usa forEach para mostrar la primera letra de cada nombre.
+
+30) Mostrar el número de caracteres de cada elemento
+Instrucciones:
+a. Crea ['hola','mundo','JS'].
+b. Usa forEach para mostrar la palabra y su cantidad de letras.

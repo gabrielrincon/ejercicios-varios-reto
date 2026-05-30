@@ -1,0 +1,153 @@
+1) Crear una promesa básica
+Instrucciones:
+a. Crea una promesa que se resuelva con el mensaje “Éxito”.
+b. Usa then() para mostrar el mensaje.
+
+2) Promesa que falla
+Instrucciones:
+a. Crea una promesa que se rechace con “Error inesperado”.
+b. Usa catch() para mostrar el error.
+
+3) Promesa con setTimeout
+Instrucciones:
+a. Crea una promesa que se resuelva después de 2 segundos.
+b. Muestra “Listo después de 2s”.
+
+4) Promesa que devuelve un número
+Instrucciones:
+a. Crea una promesa que retorne 10.
+b. Usa then() para mostrar ese número.
+
+5) Encadenar then()
+Instrucciones:
+a. Crea una promesa que devuelva 5.
+b. Luego en otro then, multiplícalo por 3.
+c. Muestra el resultado final.
+
+6) Promesa que decide según condición
+Instrucciones:
+a. Crea una función que retorne una promesa.
+b. Si el número es par, resuelve; si es impar, rechaza.
+c. Maneja then y catch.
+
+7) Promesa que devuelve un arreglo
+Instrucciones:
+a. Crea una promesa que retorne [1,2,3].
+b. En then(), recorre el arreglo.
+
+8) Promesa con JSON
+Instrucciones:
+a. Crea una promesa que devuelva {nombre:'Ana'}.
+b. Muestra el nombre en then().
+
+9) Promesa que lanza error manual
+Instrucciones:
+a. Crea una promesa que haga throw “Error manual”.
+b. Captura el error con catch().
+
+10) Promesa para sumar dos números
+Instrucciones:
+a. Crea una función que retorne una promesa.
+b. La promesa suma dos números y los retorna.
+
+11) Promesa con retraso aleatorio
+Instrucciones:
+a. Crea una promesa con setTimeout de entre 1 y 3 segundos.
+b. Muestra el tiempo usado.
+
+12) Promesa que valida una contraseña
+Instrucciones:
+a. Si la contraseña tiene más de 8 caracteres, resuelve.
+b. Si no, rechaza.
+
+13) Promise.all con tres promesas
+Instrucciones:
+a. Crea tres promesas que devuelvan 1, 2 y 3.
+b. Usa Promise.all y muestra el arreglo final.
+
+14) Promise.race con tiempos diferentes
+Instrucciones:
+a. Crea dos promesas: una tarda 1s y otra 2s.
+b. Usa Promise.race para ver cuál gana.
+
+15) Promesa que convierte texto a mayúsculas
+Instrucciones:
+a. Crea una promesa que reciba texto.
+b. La promesa lo convierte a mayúsculas.
+
+16) Promesa que obtiene números pares
+Instrucciones:
+a. Promesa que recibe un arreglo.
+b. Filtra pares y los retorna.
+
+17) Promesa que obtiene el mayor número
+Instrucciones:
+a. Promesa que recibe un arreglo.
+b. Usa Math.max y devuelve el mayor.
+
+18) Promesa que simula carga de datos
+Instrucciones:
+a. Después de 1s, retorna un arreglo de productos.
+b. Muestra los productos en then().
+
+19) Promesa que calcula promedio
+Instrucciones:
+a. Recibe un arreglo de notas.
+b. Devuelve el promedio.
+
+20) Promesa que transforma lista
+Instrucciones:
+a. Recibe números.
+b. Retorna cada número al cuadrado.
+
+21) Promesa que verifica si un usuario existe
+Instrucciones:
+a. Recibe un nombre.
+b. Si es “admin”, resuelve; si no, rechaza.
+
+22) Promesa que obtiene longitud de texto
+Instrucciones:
+a. Recibe un string.
+b. Retorna su longitud.
+
+23) Promesa que suma elementos de un arreglo
+Instrucciones:
+a. Usa reduce dentro de la promesa.
+b. Retorna la suma.
+
+24) Promesa que combina transformaciones
+Instrucciones:
+a. Recibe números.
+b. Filtra pares y devuelve solo cuadrados.
+
+25) Promesa que convierte nombres a usuario
+Instrucciones:
+a. Recibe nombre completo.
+b. Convierte a minúsculas y reemplaza espacios por guion bajo.
+
+26) Promesa que valida edad
+Instrucciones:
+a. Si edad>=18, resuelve.
+b. Si no, rechaza.
+
+27) Promesa con múltiples then encadenados
+Instrucciones:
+a. Devuelve 2.
+b. Multiplica por 5.
+c. Resta 3.
+d. Muestra resultado final.
+
+28) Promesa que obtiene la fecha actual
+Instrucciones:
+a. Devuelve new Date().
+b. Muestra la fecha.
+
+29) Promesa que ordena un arreglo
+Instrucciones:
+a. Recibe una lista.
+b. Devuelve la lista ordenada.
+
+30) Promesa que convierte una lista a string
+Instrucciones:
+a. Recibe un arreglo.
+b. Devuelve lista.join(', ').

@@ -1,0 +1,149 @@
+1) Obtener el doble de cada número
+Instrucciones:
+a. Crea [1,2,3,4].
+b. Usa map para devolver un nuevo arreglo con cada número multiplicado por 2.
+
+2) Convertir nombres a mayúsculas
+Instrucciones:
+a. Crea ['ana','luis','carlos'].
+b. Usa map para convertirlos a MAYÚSCULAS.
+
+3) Obtener longitudes de palabras
+Instrucciones:
+a. Crea ['sol','luna','estrella'].
+b. Usa map para devolver la longitud de cada palabra.
+
+4) Sumar 10 a cada número
+Instrucciones:
+a. Crea [5,10,15].
+b. Usa map para sumar 10 a cada número.
+
+5) Convertir temperaturas de Celsius a Fahrenheit
+Instrucciones:
+a. Crea [0,10,20].
+b. Usa map para convertir a Fahrenheit con (c*9/5)+32.
+
+6) Doblar edades
+Instrucciones:
+a. Crea [10,20,30].
+b. Usa map para devolver el doble de cada edad.
+
+7) Extraer nombres de objetos
+Instrucciones:
+a. Crea [{nombre:'Ana'},{nombre:'Luis'}].
+b. Usa map para devolver solo los nombres.
+
+8) Obtener el cuadrado de cada número
+Instrucciones:
+a. Crea [2,3,4].
+b. Usa map para devolver número**2.
+
+9) Convertir números a texto
+Instrucciones:
+a. Crea [1,2,3].
+b. Usa map para devolver "Número 1", etc.
+
+10) Restar 1 a cada elemento
+Instrucciones:
+a. Crea [5,4,3].
+b. Usa map para restar 1 a cada uno.
+
+11) Obtener el primer carácter de cada palabra
+Instrucciones:
+a. Crea ['Hola','Mundo','JS'].
+b. Usa map para devolver la primera letra de cada palabra.
+
+12) Escribir cada número como par o impar
+Instrucciones:
+a. Crea [1,2,3,4].
+b. Usa map para devolver “par” o “impar”.
+
+13) Obtener los precios con IVA
+Instrucciones:
+a. Crea [1000,2000,3000].
+b. Usa map para devolver precio*1.19.
+
+14) Convertir nombres propios capitalizados
+Instrucciones:
+a. Crea ['ana','luis'].
+b. Usa map para convertir “ana” a “Ana”.
+
+15) Calcular el triple de cada número
+Instrucciones:
+a. Crea [1,2,3].
+b. Usa map para devolver numero*3.
+
+16) Convertir horas a minutos
+Instrucciones:
+a. Crea [1,2,3].
+b. Usa map para convertir cada hora a 60 minutos.
+
+17) Concatenar "Hola" con cada nombre
+Instrucciones:
+a. Crea ['Ana','Luis'].
+b. Usa map para devolver 'Hola Ana', 'Hola Luis'.
+
+18) Convertir objetos a textos descriptivos
+Instrucciones:
+a. Crea [{n:'Ana', e:20},{n:'Luis',e:30}].
+b. Usa map para devolver “Ana tiene 20 años”.
+
+19) Obtener edades más un año
+Instrucciones:
+a. Crea [10,12,15].
+b. Usa map para sumar 1 a cada edad.
+
+20) Convertir números a booleanos (mayores a 10)
+Instrucciones:
+a. Crea [5,12,20].
+b. Usa map para devolver true si >10.
+
+21) Cambiar valores negativos a positivos
+Instrucciones:
+a. Crea [-1,-5,3].
+b. Usa map para devolver Math.abs(valor).
+
+22) Convertir palabras en mayúsculas pero sin acentos
+Instrucciones:
+a. Crea ['acción','camión'].
+b. Usa map para quitar acentos y pasar a mayúsculas.
+
+23) Multiplicar números por su índice
+Instrucciones:
+a. Crea [10,20,30].
+b. Usa map para devolver numero*indice.
+
+24) Crear objetos a partir de números
+Instrucciones:
+a. Crea [1,2,3].
+b. Usa map para devolver objetos {valor: numero}.
+
+25) Convertir precios en formato string con moneda
+Instrucciones:
+a. Crea [1000,2500].
+b. Usa map para devolver "$1000", "$2500".
+
+26) Convertir grados Fahrenheit a Celsius
+Instrucciones:
+a. Crea [32,50,68].
+b. Usa map con (f-32)*5/9.
+
+27) Redondear cada número
+Instrucciones:
+a. Crea [1.2,2.6,3.7].
+b. Usa map para aplicar Math.round().
+
+28) Obtener el área de círculos
+Instrucciones:
+a. Crea [1,2,3] como radios.
+b. Usa map para area = PI * r * r.
+
+29) Convertir valores booleanos a texto
+Instrucciones:
+a. Crea [true,false,true].
+b. Usa map para devolver “Sí” y “No”.
+
+30) Convertir nombres a formato de usuario
+Instrucciones:
+a. Crea ['Ana Pérez', 'Luis Mena'].
+b. Usa map para convertir a “ana_perez”, “luis_mena”.
